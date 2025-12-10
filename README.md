@@ -16,7 +16,7 @@ Repository: https://github.com/YashvanthSrinivas/R-D-HUB-Frontend-
 ### Backend
 A Django REST API that handles authentication, research paper storage, profile management, and AI-based assistance.
 
-Repository: https://github.com/YashvanthSrinivas/R-D-HUB-Backend-
+Repository: https://github.com/YashvanthSrinivas/R-D-HUB-Backend
 
 ## Features
 
